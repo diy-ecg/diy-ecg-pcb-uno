@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "diy-ecg-pcb-gnd-plane")(type "KiCad")(uri "${KIPRJMOD}/diy-ecg-pcb-gnd-plane.pretty")(options "")(descr "Local footprints for DIY-ECG Amplifier Shield"))
+)

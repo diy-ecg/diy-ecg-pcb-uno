@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "diy-ecg-einthoven-3ch")(type "KiCad")(uri "${KIPRJMOD}/diy-ecg-einthoven-3ch.pretty")(options "")(descr "Local footprints for DIY-ECG 3-Ch Einthoven Shield"))
+)
